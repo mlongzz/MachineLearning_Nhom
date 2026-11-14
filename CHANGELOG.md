@@ -1,5 +1,15 @@
 # Nhật ký đồ án
 
+## 14/11/2026
+
+- Chạy lại toàn bộ chuỗi thí nghiệm 17 mô hình (E00, E01, E02, E03) với cùng seed 42 để kiểm tra tính tái lập và đồng bộ dữ liệu đầu vào.
+- Kiểm tra lại toàn bộ mô hình đã lưu, dự đoán validation, xác suất, độ đo, CV và chia train/validation; đều khớp với cấu hình trước đó.
+- Xác nhận không có lỗi thực thi và không có cảnh báo trong lần chạy mới; mọi mô hình được kết thúc thành công.
+
+**Kết quả:** Gradient Boosting E01 và E03 tiếp tục đạt F1 validation 0,9149, Recall 0,8431, TP 43, FN 8, FP 0. Test chưa được đánh giá và không có bằng chứng kiểm định độc lập mới.
+
+**Minh chứng:** [tóm tắt kết quả](results/2026-11-14_213829_156709/SUMMARY.md), [log thí nghiệm](results/2026-11-14_213829_156709/experiment_log.csv), [kiểm chứng mô hình](results/2026-11-14_213829_156709/verification.json), [metadata](results/2026-11-14_213829_156709/metadata.json).
+
 ## 13/11/2026
 
 **Đã làm**
