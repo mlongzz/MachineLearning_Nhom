@@ -1,5 +1,15 @@
 # Nhật ký đồ án
 
+## 15/11/2026
+
+- Chạy lại thí nghiệm AI4I 2020. Cả 17 cấu hình đều chạy thành công và đã được kiểm chứng, gồm 5 cấu hình baseline ở E00 và 12 cấu hình ở E01–E03. Lần chạy ghi nhận 0 lỗi thực thi và 0 cảnh báo.
+- Notebook trình bày chất lượng dữ liệu, phân bố nhãn, số mẫu trong từng tập, boxplot các biến đầu vào, tương quan và các cờ dạng lỗi. Dữ liệu nguồn có 10.000 mẫu, trong đó 339 mẫu lỗi (3,39%), 0 ô thiếu và 0 dòng trùng.
+- Đối chiếu với lần chạy tối 14/11. Precision, Recall, F1 và các số đếm trong ma trận nhầm lẫn trên validation khớp ở cả 17 cấu hình.
+
+**Kết quả.** Gradient Boosting ở E01 và E03 cùng đạt F1 validation 0,9149 và Recall 0,8431. Mỗi cấu hình phát hiện 43/51 mẫu lỗi, bỏ sót 8 mẫu và có 0 báo động giả. Tập test chưa được đánh giá.
+
+**Minh chứng.** [Trạng thái lần chạy](results/2026-11-15_111432_153241/completion.json), [log thí nghiệm](results/2026-11-15_111432_153241/experiment_log.csv), [kết quả EDA](results/2026-11-15_111432_153241/eda/), [notebook EDA](notebooks/08_eda_15_11_2026.ipynb).
+
 ## 14/11/2026
 
 - Chạy lại toàn bộ chuỗi thí nghiệm 17 mô hình (E00, E01, E02, E03) với cùng seed 42 để kiểm tra tính tái lập và đồng bộ dữ liệu đầu vào.

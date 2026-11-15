@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-11-15T11:14:32+07:00",
+  "data_sha256": "59db4f1d9c34c58136d89e5a006ec190dcea19e9dbea74f6b3b0c6f22a44d183",
+  "config_signature": "1c1584ec8769bf20f734a4e1f2ef03c6791c5d53171068337e6e5bfae4b941bd",
+  "code_sha256": {
+    "__init__.py": "0ce92777b86684e58fa2df3dea0b18eb141e125a0ef96cc2b6fb5fb525beb136",
+    "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "cli.py": "8d094f997f2d8afbadd12e7bf5869f3fc9e80f335c38d361e67f9ac8be9e73f2",
+    "config.py": "e766e5d59d709b67248b8572e7a6f49caa216afd1cd9b36b00d42c9ec7df9998",
+    "data.py": "83927ac8676ec473f011be5d0aa9f4a7407113406939c91eaea18b54bba3f3e7",
+    "eda.py": "d37307f33f6737df303ae87823ad976db4e90a88f863e63d0700d21cfb2b5bb2",
+    "experiments.py": "61c36e44eef3f975f935cf34ca7f3c4bdbde576114f4a28f8f49a881833a2f21",
+    "figures.py": "f1dba68fd1e8330d8813883d68c8e817f384fbb872010ebacf657c9b6b0dbd55",
+    "metrics.py": "3f894fb43fd2c2c0eedcfa16420972a60a4b114f2442ff98aae5ad033f4630e3",
+    "models.py": "27efaec8f92420ceddb1f4323156110821b9b21be89b663a5aaf535571b5c9ea",
+    "reporting.py": "03f289399cc636c54fe96612dcbed39429e4ad26b7e45b145c7c9dcf9ed1217c",
+    "storage.py": "15b9376bce52296c7e78633d6a209898ac0c50dc0a21904f36c7e317cea4457e",
+    "summary.py": "ead245827e26fbd1fc3fef5dac2122d28572388bd08bdf774c639e28a0613e7b",
+    "training.py": "364b28c45748d9a64221d67455eac58d67938164c8108412403eef73bdfda581",
+    "verification.py": "20aef1cdd0e48d6a042697362762abb36ad698beba412516d7ca594bd2655e69"
+  },
+  "python": "3.13.9",
+  "dependencies": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3"
+  },
+  "seed": 42,
+  "cv": "StratifiedKFold(3, shuffle=True, random_state=42)",
+  "cv_scoring": "F1 of class 1",
+  "n_train": 7000,
+  "n_validation": 1500,
+  "n_test": 1500,
+  "test_evaluated": false,
+  "inference_input": "six raw input columns",
+  "note": "Fresh rerun; not additional independent validation evidence."
+}
