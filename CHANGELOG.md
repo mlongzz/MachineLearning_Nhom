@@ -1,5 +1,15 @@
 # Nhật ký đồ án
 
+## 18/11/2026
+
+- Chạy lại thí nghiệm AI4I 2020 với 17 mô hình gồm 5 baseline E00 và 12 mô hình E01–E03, sử dụng cùng seed 42 để kiểm tra tính tái lập.
+- Kiểm chứng mô hình đã lưu, dự đoán và xác suất trên validation, toàn bộ độ đo, train F1, CV mean F1 và tính rời nhau của phép chia dữ liệu.
+- Hoàn tất lần chạy mới trong thư mục kết quả ngày 18/11; tất cả 17 mô hình chạy thành công, không phát sinh lỗi thực thi hoặc cảnh báo.
+
+**Kết quả.** Gradient Boosting ở E01 và E03 cùng đạt F1 validation 0,9149 và Recall 0,8431. Mỗi mô hình phát hiện 43/51 mẫu lỗi, bỏ sót 8 mẫu và có 0 báo động giả; tập test chưa được đánh giá.
+
+**Minh chứng.** [Trạng thái lần chạy](results/2026-11-18_120841_817969/completion.json), [log thí nghiệm](results/2026-11-18_120841_817969/experiment_log.csv), [kiểm chứng mô hình](results/2026-11-18_120841_817969/verification.json), [tóm tắt kết quả](results/2026-11-18_120841_817969/SUMMARY.md).
+
 ## 15/11/2026
 
 - Chạy lại thí nghiệm AI4I 2020. Cả 17 cấu hình đều chạy thành công và đã được kiểm chứng, gồm 5 cấu hình baseline ở E00 và 12 cấu hình ở E01–E03. Lần chạy ghi nhận 0 lỗi thực thi và 0 cảnh báo.
